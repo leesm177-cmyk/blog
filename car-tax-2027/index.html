@@ -71,7 +71,7 @@
   .thumb img{width:100%; height:auto; display:block; border-radius:22px; border:1px solid rgba(18,38,58,.08); box-shadow:0 18px 44px rgba(10,30,48,.24)}
 
   /* ---------- cards / sections ---------- */
-  main{padding:22px 0 10px}
+  main.wrap{padding-top:26px; padding-bottom:10px}
   .card{
     background:var(--paper); border:1px solid var(--line); border-radius:22px;
     padding:30px 30px 24px; margin:0 0 20px; box-shadow:0 4px 18px rgba(18,38,58,.05);
@@ -245,7 +245,7 @@
   .sources .src-note{font-size:14.5px; color:var(--muted)}
 
   /* ---------- footer ---------- */
-  footer{padding:6px 0 56px; color:#6A7C8A; font-size:13.5px; line-height:1.7; text-align:center}
+  footer.wrap{padding:6px 18px 56px; color:#6A7C8A; font-size:13.5px; line-height:1.7; text-align:center}
   footer .bar{height:4px; width:56px; border-radius:4px; background:var(--gold); margin:0 auto 16px}
 
   /* ---------- toast ---------- */
@@ -264,6 +264,10 @@
     .thumb{max-width:340px}
     h3{font-size:18px}
     details.faq .a{padding-left:16px}
+    table{min-width:460px; font-size:14.5px}
+    th,td{padding:9px 9px}
+    .steps li{padding:12px 12px 12px 62px}
+    .steps li::before{left:10px; width:42px; height:48px}
   }
   @media print{
     .no-print{display:none !important}
@@ -489,7 +493,7 @@
 
     <details class="faq">
       <summary>연세액이 10만 원 미만인 차량도 연납할 수 있나요?</summary>
-      <div class="a"><b>A.</b> 위택스 상담사례 기준으로, 연세액이 10만 원 미만인 차량은 <strong>1월과 3월에만</strong> 연납 신청을 할 수 있습니다. (2026년 위택스 안내 기준)</div>
+      <div class="a"><b>A.</b> 위택스 상담사례에 따르면, 연세액이 10만 원 미만인 차량은 <strong>1월과 3월에만</strong> 연납 신청을 할 수 있습니다. (2026년 위택스 안내 기준)</div>
     </details>
     <details class="faq">
       <summary>서울에 등록된 차량인데 위택스에서 신청이 안 돼요.</summary>
@@ -658,7 +662,7 @@ STEP 4. 직접 결제
 6. 자주 묻는 질문 (FAQ)
 
 Q. 연세액이 10만 원 미만인 차량도 연납할 수 있나요?
-A. 위택스 상담사례 기준으로, 연세액이 10만 원 미만인 차량은 1월과 3월에만 연납 신청을 할 수 있습니다. (2026년 위택스 안내 기준)
+A. 위택스 상담사례에 따르면, 연세액이 10만 원 미만인 차량은 1월과 3월에만 연납 신청을 할 수 있습니다. (2026년 위택스 안내 기준)
 
 Q. 서울에 등록된 차량인데 위택스에서 신청이 안 돼요.
 A. 1월 연납 기간에는 서울시 차량의 위택스 신청이 제한됩니다. 서울시 이택스(etax.seoul.go.kr) 또는 STAX 앱에서 [신고납부] → [자동차세 연납]으로 신청하세요.
