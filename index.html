@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>블로그 원고 모음</title>
+  <style>
+    :root { --bg: #f4f7f6; --card: #ffffff; --text: #12263a; --muted: #546676; --accent: #159a7e; --border: #dde6e3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    .list { display: grid; gap: 14px; }
+    a.item { display: flex; gap: 16px; align-items: center; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px; transition: transform .12s ease, border-color .12s ease; }
+    a.item:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .thumb { width: 72px; height: 72px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #e7eeec; }
+    .meta { font-size: 12px; color: var(--accent); font-weight: 700; margin-bottom: 4px; }
+    .title { font-size: 16px; font-weight: 700; margin: 0 0 3px; }
+    .desc { font-size: 13px; color: var(--muted); margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>블로그 원고 모음</h1>
+    <p class="sub">네이버 블로그 발행 전 검토·옮기기용 원고와 이미지 모음입니다.</p>
+    <div class="list">
+      <a class="item" href="./car-tax-2027/">
+        <img class="thumb" src="./car-tax-2027/00_thumbnail_1x1.png" alt="2027 자동차세 연납 할인 총정리 썸네일">
+        <div>
+          <div class="meta">2027-01-01 · 생활·세금 정보</div>
+          <div class="title">2027 자동차세 연납 할인 총정리 (약 4.58% 절세)</div>
+          <p class="desc">1월 16일~2월 1일 신청 기간·위택스/이택스 4단계·주의사항 · 썸네일 1장 + 인포그래픽 3장</p>
+        </div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
